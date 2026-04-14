@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-health",
+      "description": "A calming health-themed background showing wellness and care.",
+      "imageUrl": "https://picsum.photos/seed/health1/1200/600",
+      "imageHint": "health wellness"
+    },
+    {
+      "id": "doctor-consultation",
+      "description": "A professional setting for a medical consultation.",
+      "imageUrl": "https://picsum.photos/seed/doctor1/800/600",
+      "imageHint": "doctor medical"
+    },
+    {
+      "id": "health-checkup",
+      "description": "Symbolic image of a health checkup and monitoring.",
+      "imageUrl": "https://picsum.photos/seed/checkup1/400/300",
+      "imageHint": "medical checkup"
+    }
+  ]
 }
